@@ -7,7 +7,7 @@ import java.util.concurrent.atomic.AtomicReference;
 public class HeadingRenderer {
 
     public String renderHeader(MarkdownStructure heading) {
-        AtomicReference<String> output = new AtomicReference<>("Markdown Structure: HEADING " +
+        AtomicReference<String> output = new AtomicReference<>("Markdown Structure: HEADING \n" +
                 heading.getContent());
         return output.get();
     }

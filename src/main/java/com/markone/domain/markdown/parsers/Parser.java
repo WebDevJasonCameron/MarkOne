@@ -8,7 +8,6 @@ public class Parser {
     // ATTs
     String line;
 
-
     // CON
     public Parser(String line) {
         this.line = line;
