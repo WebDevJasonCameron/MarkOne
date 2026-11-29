@@ -12,7 +12,7 @@ public class HeadingParser {
 
     public static Header parseHeader(String line) {
         Header header = new Header();
-        header.setLevel(1);
+        header.setLevel(line);
         header.setContent(line);
         return header;
     }

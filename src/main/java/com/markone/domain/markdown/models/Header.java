@@ -12,12 +12,21 @@ public class Header implements MarkdownStructure {
 
     // CONs
 
+    // METHs
+    public int determineLevel(String line) {
+        int count = 0;
+        while (count < line.length() && line.charAt(count) == '#') {
+            count++;
+        }
+        return count;
+    }
+
     // GETs & SETs
     public int getLevel() {
         return level;
     }
-    public void setLevel(int level) {
-        this.level = level;
+    public void setLevel(String line) {
+        this.level =  determineLevel(line);
     }
 
     public String getContent() {
