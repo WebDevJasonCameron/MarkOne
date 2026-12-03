@@ -41,6 +41,13 @@
             <version>5.18.0</version>
             <scope>test</scope>
         </dependency>
+
+        <!--MD AST-->
+        <dependency>
+            <groupId>com.vladsch.flexmark</groupId>
+            <artifactId>flexmark</artifactId>
+            <version>0.64.8</version>
+        </dependency>
     </dependencies>
 
 
