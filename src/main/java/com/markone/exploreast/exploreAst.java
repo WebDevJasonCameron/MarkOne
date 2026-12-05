@@ -9,5 +9,8 @@ public class exploreAst {
         Parser parser = Parser.builder().build();
         Node document = parser.parse("# Lothar");
         System.out.println(document);
+        System.out.println(document.getFirstChild());
+        System.out.println(document.getClass().getSimpleName());
+        System.out.println(document.getFirstChild().getClass().getSimpleName());
     }
 }
