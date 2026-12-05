@@ -10,5 +10,6 @@ public class MarkdownParserTest {
         int result = 2 + 2;
 
         assertEquals(4, result);
+        // Quick test
     }
 }
