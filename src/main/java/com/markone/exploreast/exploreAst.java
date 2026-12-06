@@ -26,6 +26,7 @@ public class exploreAst {
         loopThroughChildrenGetType(document);
         System.out.println("\n");
         loopThroughChildrenPrintData(document);
+        System.out.println("We just test outputs");
 
 
     }
