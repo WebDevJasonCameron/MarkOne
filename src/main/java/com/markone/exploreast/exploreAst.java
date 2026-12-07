@@ -2,6 +2,7 @@ package com.markone.exploreast;
 
 import com.vladsch.flexmark.parser.Parser;
 import com.vladsch.flexmark.util.ast.Node;
+import com.vladsch.flexmark.ast.Heading;
 
 public class exploreAst {
 
@@ -22,13 +23,18 @@ public class exploreAst {
         Node document = parser.parse(markdown);
 
         printOriginalMarkdown(document);
-        System.out.println("\n");
+        quickBarPrint();
         loopThroughChildrenGetType(document);
-        System.out.println("\n");
+        quickBarPrint();
         loopThroughChildrenPrintData(document);
-        System.out.println("We just test outputs");
+        quickBarPrint();
+        inspectHeadings(document);
 
 
+    }
+
+    public static void quickBarPrint(){
+        System.out.println("------------------");
     }
 
     public static void printOriginalMarkdown(Node document) {
@@ -44,6 +50,17 @@ public class exploreAst {
     public static void loopThroughChildrenPrintData(Node document) {
         for (Node child : document.getChildren()) {
             System.out.println(child.getChars());
+        }
+    }
+
+    public static void inspectHeadings(Node document) {
+        for (Node child : document.getChildren()) {
+            if (child instanceof Heading heading) {
+                System.out.println("Structure: Heading" );
+                System.out.println("Level: " + heading.getLevel());
+                System.out.println("Content: " + heading.getText());
+
+            }
         }
     }
 
