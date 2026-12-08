@@ -22,13 +22,15 @@ public class exploreAst {
         Parser parser = Parser.builder().build();
         Node document = parser.parse(markdown);
 
-        printOriginalMarkdown(document);
+//        printOriginalMarkdown(document);
+//        quickBarPrint();
+//        loopThroughChildrenGetType(document);
+//        quickBarPrint();
+//        loopThroughChildrenPrintData(document);
+//        quickBarPrint();
+//        inspectHeadings(document);
         quickBarPrint();
-        loopThroughChildrenGetType(document);
-        quickBarPrint();
-        loopThroughChildrenPrintData(document);
-        quickBarPrint();
-        inspectHeadings(document);
+        inspectTree(document, 0);
 
 
     }
@@ -61,6 +63,12 @@ public class exploreAst {
                 System.out.println("Content: " + heading.getText());
 
             }
+        }
+    }
+
+    public static void inspectTree(Node node, int depth) {
+        for (Node child : node.getChildren()) {
+            System.out.println(depth + " " + child.getChars());
         }
     }
 
