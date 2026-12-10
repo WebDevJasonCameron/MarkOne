@@ -67,8 +67,10 @@ public class exploreAst {
     }
 
     public static void inspectTree(Node node, int depth) {
+        System.out.println(" ".repeat(depth) + node.getClass().getSimpleName());
+
         for (Node child : node.getChildren()) {
-            System.out.println(depth + " " + child.getChars());
+            inspectTree(child, depth + 1);
         }
     }
 
